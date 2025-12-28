@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Composite Veneer Masterclass | Dr Charles Brandon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0f1115;
+  --card: #161a22;
+  --text: #e6e8ec;
+  --muted: #a5adbb;
+  --accent: #d4af37;
+  --max: 1100px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+section {
+  padding: 90px 24px;
+}
+
+.container {
+  max-width: var(--max);
+  margin: auto;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 2.1rem;
+  margin-bottom: 32px;
+}
+
+p {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--accent);
+  color: #000;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 28px;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  margin-left: 12px;
+}
+
+.hero {
+  background: linear-gradient(180deg, #0f1115 0%, #121622 100%);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero ul {
+  margin-top: 24px;
+}
+
+.hero li {
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: var(--card);
+  padding: 32px;
+  border-radius: 12px;
+}
+
+.badge {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+.timeline {
+  display: grid;
+  gap: 28px;
+}
+
+footer {
+  background: #0b0d12;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+@media(max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+    font-size: 2.3rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">4-Day Advanced Hands-On Programme</span>
+      <h1>Composite Veneer Masterclass</h1>
+      <p>
+        A comprehensive, hands-on programme designed for clinicians who want predictable,
+        high-end composite veneers using a repeatable full-arch workflow.
+      </p>
+
+      <ul>
+        <li>• 32 hours verifiable CPD</li>
+        <li>• Full maxillary arches from smile design to finish</li>
+        <li>• Limited cohort, intensive mentoring</li>
+      </ul>
+
+      <a href="#enrol" class="btn">Enrol Now</a>
+      <a href="#overview" class="btn secondary">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <p><strong>Location:</strong> UK</p>
+      <p><strong>Time:</strong> 09:00 – 17:00 daily</p>
+      <p><strong>Format:</strong> Practical, in-person</p>
+      <p><strong>Level:</strong> Advanced</p>
+    </div>
+  </div>
+</section>
+
+<!-- OUTCOMES -->
+<section>
+  <div class="container">
+    <h2>What You Will Be Able to Do</h2>
+    <div class="card-grid">
+      <div class="card">Design predictable smiles using photography and DSD principles</div>
+      <div class="card">Construct accurate palatal shells using stents</div>
+      <div class="card">Layer composite with correct anatomy, translucency, and texture</div>
+      <div class="card">Finish and polish veneers to a lifelike standard</div>
+      <div class="card">Photograph cases for presentation and ethical marketing</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section>
+  <div class="container">
+    <h2>Who This Course Is For</h2>
+    <div class="card-grid">
+      <div class="card">
+        <strong>Ideal For</strong>
+        <p>Clinicians already placing composite restorations who want a predictable veneer workflow.</p>
+      </div>
+      <div class="card">
+        <strong>Not Suitable For</strong>
+        <p>Beginners with no composite or anterior restorative experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section>
+  <div class="container">
+    <h2>Course Structure</h2>
+    <div class="timeline">
+      <div class="card"><strong>Day 1:</strong> Smile design, photography, planning, palatal shells</div>
+      <div class="card"><strong>Day 2:</strong> Layering techniques and morphology control</div>
+      <div class="card"><strong>Day 3:</strong> Texture, polish, corrections and refinement</div>
+      <div class="card"><strong>Day 4:</strong> Case finalisation, photography, troubleshooting</div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTOR -->
+<section>
+  <div class="container">
+    <h2>Your Instructor</h2>
+    <div class="card">
+      <p>
+        <strong>Dr Charles Brandon</strong> is an internationally recognised clinician and educator
+        focusing on advanced composite and aesthetic dentistry. He lectures globally and is known
+        for a precise, repeatable approach to restorative excellence.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="enrol">
+  <div class="container">
+    <h2>Enrolment</h2>
+    <div class="card">
+      <p><strong>Course Fee:</strong> £XXXX</p>
+      <p>Includes materials, consumables, and certification.</p>
+      <a href="#" class="btn">Secure Your Place</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Dr Charles Brandon · All rights reserved</p>
+</footer>
+
+</body>
+</html>
